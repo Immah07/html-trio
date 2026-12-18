@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: Replace https://your-domain.example/ with the real published
+     website address before submitting this sitemap to Google Search Console. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://your-domain.example/index.html</loc></url>
+    <url><loc>https://your-domain.example/about.html</loc></url>
+    <url><loc>https://your-domain.example/members.html</loc></url>
+    <url><loc>https://your-domain.example/skills.html</loc></url>
+    <url><loc>https://your-domain.example/projects.html</loc></url>
+    <url><loc>https://your-domain.example/contact.html</loc></url>
+</urlset>
